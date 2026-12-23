@@ -1,90 +1,22 @@
-📝 Flask Quiz Application
-
-A full-featured Quiz Management System built with Flask and MySQL.
-It provides separate dashboards for Students and Teachers, allowing teachers to create quizzes and students to attempt them in a secure environment.
-
-✨ Features
-👩‍🏫 Teacher Dashboard
-
-Create new quizzes with unique quiz codes
-
-Add multiple-choice questions with correct answers and marks
-
-Manage quizzes (title, description, max questions)
-
-Share quiz codes with students using quiz code
-
-👨‍🎓 Student Dashboard
-
-Register & Login securely
-
-Enter quiz code to attempt a quiz
-
-View available quizzes
-
-Attempt quizzes with live marking
-
-📊 Results & Analytics
-
-Automatic calculation of scores
-
-Store results in database (result_info)
-
-Display quiz results with student performance
-
-🛠️ Tech Stack
-
-Backend: Flask (Python)
-
-Database: MySQL
-
-Frontend: HTML, CSS (dark & vintage themed UI)
-
-⚙️ Installation
-
-Clone the repository:
-
-git clone https://github.com/yourusername/Flask-Quiz-App.git
-cd Flask-Quiz-App
-
-
-Create a virtual environment and install dependencies:
-
-pip install -r requirements.txt
-
-
-Setup MySQL database:
-
-Create a database named quiz_database
-
-Run the SQL scripts to create required tables (user_info, quiz_info, result_info, etc.)
-
-Run the app:
-
-python app.py
-
-
-Open in browser:
-
-http://127.0.0.1:5000/
-
-📂 Project Structure
-Flask-Quiz-App/
-│── app.py                # Main Flask app
-│── templates/            # HTML Templates (welcome, login, register, dashboards, quiz, etc.)
-│── static/               # CSS, JS, and images
-│── requirements.txt      # Dependencies
-│── README.md             # Project description
-
-🚀 Future Enhancements
-
-Add quiz scheduling & timer
-
-Export results to CSV/PDF
-
-Graphical analytics for teachers
-
-Enhanced security with password hashing
-
-📌 Author: RAVINDRA VIDYASAGAR PANDEY
-📌 License: MIT
+# QuizMaster
+A Flask and MySQL quiz management app with separate teacher and student workflows. Teachers create multiple choice quizzes and share access codes; students join a quiz and receive a score after submission.
+## Features
+- Teacher and student registration and sign in
+- Create quizzes with questions, answer choices, and marks
+- Join quizzes with a shareable code
+- Submit answers and view calculated results
+- Role-specific dashboards built with Flask templates
+## Stack
+- Python and Flask
+- MySQL
+- HTML, CSS, and JavaScript
+## Run locally
+1. Clone this repository and create a Python virtual environment.
+2. Install Flask and the MySQL connector imported by `app.py`. This repository does not currently include a dependency file, so confirm the imports before installing packages.
+3. Create the MySQL database and tables expected by the SQL statements in `app.py`. Configure the local database connection in the application. Keep real credentials out of Git.
+4. Start the app with `python app.py`, then open `http://127.0.0.1:5000`.
+## Repository layout
+- `app.py` — Flask routes and application logic
+- `templates/` — authentication, dashboards, and quiz pages
+- `static/` — frontend assets
+A dependency file, documented environment variables, and automated tests would make the project easier to install and review.
